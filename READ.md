@@ -1,3 +1,0 @@
-
-CAPSTONE PROJECT
-
