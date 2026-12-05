@@ -47,7 +47,13 @@ def main():
             if result.empty:
                 print('No traffic records found for this timestamp.')
             else:
-                print(result.to_string(index=False))
+                result['congestion_category'] = result['congestion_category'].map({
+            0: 'Low',
+            1: 'Medium',
+            2: 'High'
+            })
+
+            print(result.to_string(index=False))
 
         elif args.command == 'high-traffic':
             result = df.loc[df['traffic_volume'] > 5500,
