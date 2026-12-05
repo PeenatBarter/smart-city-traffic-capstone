@@ -18,21 +18,7 @@ class TrafficParser(argparse.ArgumentParser):
         logger.error('Invalid command or arguments: %s', message)
         super().error(message)
 
-
-def guide():
-    print("Welcome to the Mini Traffic Analytics Application!")
-    print("Available commands:")
-    print("  traffic <date_time>     - Query a specific timestamp")
-    print("       Follow date format: YYYY-MM-DD HH:MM:SS")
-    print("  high-traffic            - Identify high-traffic periods")
-    print("  medium-traffic          - Identify medium-traffic periods")
-    print("  low-traffic             - Identify low-traffic periods")
-    print("  compare                 - Compare weekday and weekend traffic")
-    print()
-
-
 def main():
-    guide()
     # Set up argument parser and subcommands
     parser = TrafficParser(description='Mini Traffic Analytics Application')
     commands = parser.add_subparsers(dest='command', required=True)
