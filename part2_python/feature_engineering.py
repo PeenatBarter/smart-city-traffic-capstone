@@ -26,7 +26,7 @@ def engineer_features(df):
     # Weather features
     df['is_raining'] = (df['rain_1h'] > 0).astype(int)       #create binary indicator for rain
     df['is_snowing'] = (df['snow_1h'] > 0).astype(int)       #create binary indicator for snow
-    df = pd.get_dummies(df, columns=['weather_main', 'weather_description'], dtype=int)   #one-hot encode weather categorical features
+    df = pd.get_dummies(df, columns=['weather_main'], dtype=int)   #one-hot encode weather categorical features
     logger.info('Weather indicators and one-hot encoded weather features created.')
 
     # Numerical features: min-max normalisation

@@ -1,0 +1,120 @@
+2026-12-05 13:51:12,067 : INFO - Pipeline started.
+2026-12-05 13:51:12,070 : ERROR - Error occurred while loading CSV: [Errno 2] No such file or directory: 'Metro_Interstate_Traffic_Volume.csv'
+2026-12-05 13:51:12,070 : ERROR - Pipeline failed: [Errno 2] No such file or directory: 'Metro_Interstate_Traffic_Volume.csv'
+Traceback (most recent call last):
+  File "C:\Users\JY-Desktop\Desktop\smart-city-traffic-capstone\part2_python\pipeline.py", line 97, in <module>
+    df = load_data(
+        "Metro_Interstate_Traffic_Volume.csv")
+  File "C:\Users\JY-Desktop\Desktop\smart-city-traffic-capstone\part2_python\pipeline.py", line 14, in load_data
+    df = pd.read_csv(file_path, keep_default_na=False)
+  File "C:\Users\JY-Desktop\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\JY-Desktop\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 300, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\JY-Desktop\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1645, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\JY-Desktop\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1904, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\JY-Desktop\anaconda3\Lib\site-packages\pandas\io\common.py", line 930, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: 'Metro_Interstate_Traffic_Volume.csv'
+2026-12-05 13:51:33,793 : ERROR - Error occurred while loading CSV: [Errno 2] No such file or directory: 'Metro_Interstate_Traffic_Volume.csv'
+2026-12-05 13:51:33,793 : ERROR - Feature engineering failed: [Errno 2] No such file or directory: 'Metro_Interstate_Traffic_Volume.csv'
+Traceback (most recent call last):
+  File "C:\Users\JY-Desktop\Desktop\smart-city-traffic-capstone\part2_python\feature_engineering.py", line 61, in <module>
+    df = load_data('Metro_Interstate_Traffic_Volume.csv')
+  File "C:\Users\JY-Desktop\Desktop\smart-city-traffic-capstone\part2_python\pipeline.py", line 14, in load_data
+    df = pd.read_csv(file_path, keep_default_na=False)
+  File "C:\Users\JY-Desktop\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 873, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\JY-Desktop\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 300, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\JY-Desktop\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1645, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\JY-Desktop\anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1904, in _make_engine
+    self.handles = get_handle(
+                   ~~~~~~~~~~^
+        f,
+        ^^
+    ...<6 lines>...
+        storage_options=self.options.get("storage_options", None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\JY-Desktop\anaconda3\Lib\site-packages\pandas\io\common.py", line 930, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+FileNotFoundError: [Errno 2] No such file or directory: 'Metro_Interstate_Traffic_Volume.csv'
+2026-12-05 13:53:11,469 : INFO - Pipeline started.
+2026-12-05 13:53:11,567 : INFO - CSV loaded successfully.
+2026-12-05 13:53:11,568 : INFO - Schema validation successful.
+2026-12-05 13:53:11,583 : WARNING - holiday: 48204 rows modified to standardise categorical values.
+2026-12-05 13:53:11,586 : WARNING - weather_main: 48204 rows modified to standardise categorical values.
+2026-12-05 13:53:11,590 : WARNING - weather_description: 1730 rows modified to standardise categorical values.
+2026-12-05 13:53:11,609 : WARNING - date_time: 48204 rows converted to datetime format.
+2026-12-05 13:53:11,617 : INFO - Timestamp validation: no invalid timestamps (0 rows dropped).
+2026-12-05 13:53:11,656 : WARNING - 17 rows dropped because they were duplicates.
+2026-12-05 13:53:11,657 : WARNING - temp: 10 rows set to NaN due to temperature at or below 0 Kelvin.
+2026-12-05 13:53:11,657 : WARNING - rain_1h: 1 rows set to NaN due to rainfall beyond 9000 mm.
+2026-12-05 13:53:11,661 : WARNING - temp, month 1: 4 rows imputed with median 266.83 to replace missing or invalid readings.
+2026-12-05 13:53:11,662 : WARNING - temp, month 2: 6 rows imputed with median 266.51 to replace missing or invalid readings.
+2026-12-05 13:53:11,664 : INFO - temp: monthly median imputation step completed.
+2026-12-05 13:53:11,666 : WARNING - rain_1h, month 7: 1 rows imputed with median 0.0 to replace missing or invalid readings.
+2026-12-05 13:53:11,667 : INFO - rain_1h: monthly median imputation step completed.
+2026-12-05 13:53:11,667 : INFO - Pipeline completed successfully.
+2026-12-05 13:53:50,701 : INFO - CSV loaded successfully.
+2026-12-05 13:53:50,701 : INFO - Schema validation successful.
+2026-12-05 13:53:50,705 : WARNING - holiday: 48204 rows modified to standardise categorical values.
+2026-12-05 13:53:50,708 : WARNING - weather_main: 48204 rows modified to standardise categorical values.
+2026-12-05 13:53:50,711 : WARNING - weather_description: 1730 rows modified to standardise categorical values.
+2026-12-05 13:53:50,731 : WARNING - date_time: 48204 rows converted to datetime format.
+2026-12-05 13:53:50,732 : INFO - Timestamp validation: no invalid timestamps (0 rows dropped).
+2026-12-05 13:53:50,759 : WARNING - 17 rows dropped because they were duplicates.
+2026-12-05 13:53:50,760 : WARNING - temp: 10 rows set to NaN due to temperature at or below 0 Kelvin.
+2026-12-05 13:53:50,761 : WARNING - rain_1h: 1 rows set to NaN due to rainfall beyond 9000 mm.
+2026-12-05 13:53:50,764 : WARNING - temp, month 1: 4 rows imputed with median 266.83 to replace missing or invalid readings.
+2026-12-05 13:53:50,765 : WARNING - temp, month 2: 6 rows imputed with median 266.51 to replace missing or invalid readings.
+2026-12-05 13:53:50,767 : INFO - temp: monthly median imputation step completed.
+2026-12-05 13:53:50,769 : WARNING - rain_1h, month 7: 1 rows imputed with median 0.0 to replace missing or invalid readings.
+2026-12-05 13:53:50,770 : INFO - rain_1h: monthly median imputation step completed.
+2026-12-05 13:53:50,771 : INFO - Before feature engineering: 48187 rows, 9 columns.
+2026-12-05 13:53:50,783 : INFO - Time features created.
+2026-12-05 13:53:50,802 : INFO - Weather indicators and one-hot encoded weather features created.
+2026-12-05 13:53:50,803 : INFO - temp: scaled feature created.
+2026-12-05 13:53:50,803 : INFO - clouds_all: scaled feature created.
+2026-12-05 13:53:50,805 : INFO - Fixed threshold congestion target created.
+2026-12-05 13:53:50,805 : INFO - After feature engineering: 48187 rows, 65 columns.
+2026-12-05 13:53:51,422 : INFO - Engineered dataset saved successfully.
+2026-12-05 13:54:43,225 : INFO - Figure saved: traffic_by_hour.png
+2026-12-05 13:54:43,496 : INFO - Figure saved: weekday_weekend_average_traffic.png
+2026-12-05 13:54:44,245 : INFO - Figure saved: temperature_vs_traffic.png
+2026-12-05 13:55:42,964 : ERROR - Invalid command or arguments: the following arguments are required: command
+2026-12-05 13:56:47,236 : ERROR - Invalid command or arguments: the following arguments are required: date_time
+2026-12-05 13:57:14,620 : INFO - Command: traffic, Arguments: {'command': 'traffic', 'date_time': '18.20.2024'}
+2026-12-05 13:57:14,621 : ERROR - Command failed: time data '18.20.2024' does not match format '%Y-%m-%d %H:%M:%S'
+2026-12-05 13:57:38,702 : ERROR - Invalid command or arguments: unrecognized arguments: 23:04:00
+2026-12-05 13:58:01,654 : ERROR - Invalid command or arguments: unrecognized arguments: 12:04:00
+2026-12-05 13:58:31,882 : ERROR - Invalid command or arguments: unrecognized arguments: 12:00:00
+2026-12-05 14:00:15,202 : ERROR - Invalid command or arguments: unrecognized arguments: 12:00:00
+2026-12-05 14:00:56,292 : ERROR - Invalid command or arguments: unrecognized arguments: 10:00:00
+2026-12-05 14:01:48,257 : INFO - Command: traffic, Arguments: {'command': 'traffic', 'date_time': '2015-08-16 12:00:00'}
+2026-12-05 14:10:09,465 : INFO - Command: traffic, Arguments: {'command': 'traffic', 'date_time': '2015-08-16 12:00:00'}
+2026-12-05 14:10:37,564 : INFO - Command: high-traffic, Arguments: {'command': 'high-traffic'}
+2026-12-05 14:11:02,351 : INFO - Command: compare, Arguments: {'command': 'compare'}
