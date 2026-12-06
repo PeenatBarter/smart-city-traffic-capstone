@@ -1,0 +1,29 @@
+{
+  "features": [
+    "traffic_volume",
+    "temp",
+    "rain_1h",
+    "snow_1h",
+    "clouds_all",
+    "hour_sin",
+    "hour_cos",
+    "day_of_week_sin",
+    "day_of_week_cos",
+    "is_weekend",
+    "is_holiday",
+    "is_raining",
+    "is_snowing",
+    "weather_main_clear",
+    "weather_main_clouds",
+    "weather_main_drizzle",
+    "weather_main_fog",
+    "weather_main_haze",
+    "weather_main_mist",
+    "weather_main_rain",
+    "weather_main_smoke",
+    "weather_main_snow",
+    "weather_main_squall",
+    "weather_main_thunderstorm"
+  ],
+  "lookback": 24
+}
